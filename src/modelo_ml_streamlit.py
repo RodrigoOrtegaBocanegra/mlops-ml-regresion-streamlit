@@ -49,6 +49,7 @@ st.image(image, use_container_width=True) #use_column_width esta "deprecated"
 
 st.sidebar.write("Suba el archivo CSV correspondiente para realizar la predicción")
 
+
 #------------------------------------------------------------------------------------------
 # Cargar el archivo CSV desde la barra lateral
 uploaded_file = st.sidebar.file_uploader(" ", type=['csv'])
