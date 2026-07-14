@@ -18,6 +18,9 @@ gcloud artifacts repositories create repo-mlops-streamlit-regresion --repository
 - git remote add origin https://github.com/RodrigoOrtegaBocanegra/mlops-ml-regresion-streamlit.git
 - git push -u origin main
 
+
+- git remote remove origin
+
 ## Cuando deseas volver a subir por algun error corres lo siguiente:
 - git add .
 - git commit -m "Correccion3"
